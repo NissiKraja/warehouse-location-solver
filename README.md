@@ -1,4 +1,4 @@
-# Warehouse Location Problem Solver
+# Warehouse Location Solver
 
 **Constraint-programming branch-and-bound with exact MIP verification**
 
