@@ -1,0 +1,3 @@
+# Warehouse Location Problem Solver — Enis Kraja
+# PuLP 3+ changed its API; this project needs PuLP 2.x
+pulp>=2.7,<3
